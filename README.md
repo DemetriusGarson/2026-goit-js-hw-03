@@ -1,2 +1,2 @@
-# 2026-goit-js-hw-02
-JS_HomeWork#2
+# 2026-goit-js-hw-03
+JS_HomeWork#3
